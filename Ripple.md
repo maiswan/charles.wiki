@@ -3,7 +3,7 @@ The **Ripple** module is responsible for displaying ripples when the slideshow i
 ## Example
 ```js
 // Option 1: define your own controller
-x = new NoiseController(ripple);
+x = new RippleController();
 
 // Option 2: use the built-in controller
 x = controllers.get("ripple");
