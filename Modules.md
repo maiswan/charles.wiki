@@ -12,11 +12,16 @@ All modules, built-in or not, share these characteristics:
 | Feature | Description |
 |----|----|
 | `Identifier` | A unique string identifier |
-| `get isEnabled()` | Returns whether the module is enabled or not |
+| `get isEnabled()` | Returns whether the module is enabled |
 | `enable()` | Enables the module |
 | `disable()` | Disables the module |
-| `toggle()` | En/disable the module |
-| `receieve()` | Accepts a string array and convert the contents into actions |
+| `toggle()` | En/disables the module |
+| `receieve()` | Accepts a string array and converts into content into a command and execute it. This method is used by the [[Lively]] adapter. |
+
+For all modules, `receive()` understands the following commands:
+* `enable`
+* `disable`
+* `toggle`
 
 ## Built-in Modules
 * [[Slideshow]]

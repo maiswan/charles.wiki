@@ -1,7 +1,7 @@
 While technically not a module, this functionality allows [Lively Wallpaper](https://github.com/Lively-wallpaper/lively) to interact with charles.
 
 > [!IMPORTANT]
-> Interaction is omni-directional. It is possible to command charles through Lively Wallpaper, but impossible to have charles return any values. 
+> It is possible to command charles through Lively Wallpaper, but charles cannot return any values. 
 
 ## Lively Wallpaper App
 Right-clicking the wallpaper reveals the _customize_ option. Enter commands into the textbox labelled "Parameter".
@@ -14,12 +14,6 @@ Exemplar commands include
 * `noise disable`
 * `slideshow nextImage`
 * `slideshow setIntervalPeriod 10000`
-
-## Accepted Commands
-All modules understand these commands
-* `enable`
-* `disable`
-* `toggle`
 
 Each module may accept a wider set of instructions. Refer to their documentation for more info.
 
