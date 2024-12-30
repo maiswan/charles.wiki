@@ -2,16 +2,11 @@ The **Noise** module is responsible for dimming the slideshow and adding graysca
 
 ## Example
 ```js
-// Option 1: define your own controller
-base = document.getElementById("base"); // the noise will be displayed on top of base
-x = new NoiseController(base, 1, 0.5);
-
-// Option 2: use the built-in controller
 x = controllers.get("noise");
-
-// Enable the module
 x.enable();
-
+x.brightness = 0.1; 
+await delay(200);
+x.brightness = 1.0; // flashbang the user
 ```
 
 ## Controller Definition
@@ -19,6 +14,7 @@ x.enable();
 
 | Feature | Description |
 |---------|-------------|
+| `Identifier` | `"noise"` |
 |`constructor(canvas, noise, brightness)`| Initializes a new instance of `NoiseController` with the base element to display the noise atop and the brightness of the slideshow. |
 | `noise` | Get/set the opacity of the noise above the image |
 | `brightness` | Get/set the brightness of the slideshow |
