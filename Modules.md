@@ -27,6 +27,7 @@ For all modules, `receive()` understands the following commands:
 * [[Slideshow]]
 * [[Noise]]
 * [[Ripple]]
+* [[Backdrop Filter]]
 * [[Lively]] (technically not a module)
 
 ## Do-it-Yourself
