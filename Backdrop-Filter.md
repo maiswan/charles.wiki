@@ -24,7 +24,9 @@ x.clear() // tamper with the evidence
 | `clear()` | Remove all filters |
 
 `receive(parameters)` accepts these additional commands:
-* None (I forgot to implement them)
+* `set key value`
+* `clear`
+* I forgot to implement `remove`
 
 > [!NOTE]
 > This module should be initialized after the slideshow module. Otherwise, the noise will be placed behind the photos.
