@@ -1,4 +1,4 @@
-The **Noise** module is responsible for dimming the slideshow and adding grayscale noise atop the images.
+The **Noise** module is responsible for adding grayscale noise atop the images.
 
 ## Example
 ```js
@@ -13,16 +13,14 @@ x.enable();
 | Feature | Description |
 |---------|-------------|
 | `Identifier` | `"noise"` |
-|`constructor(canvas, noise, brightness)`| Initializes a new instance of `NoiseController` with the base element to display the noise atop and the brightness of the slideshow. |
+|`constructor(canvas, noise)`| Initializes a new instance of `NoiseController` with the base element to display the noise atop the slideshow. |
 | `noise` | Get/set the opacity of the noise above the image |
-| `brightness` | ⚠ Get/set the brightness of the slideshow |
 
 `receive(parameters)` accepts these additional commands:
 * `setNoise noiseOpacity`
-* `setBrightness brightness` ⚠
 
-> [!IMPORTANT]
-> The brightness option is deprecated. Use the [[Backdrop Filter]] module instead.
+> [!WARNING]
+> The brightness option is removed. Use the [[Backdrop Filter]] module instead.
 
 > [!NOTE]
 > This module should be initialized after the slideshow module. Otherwise, the noise will be placed behind the photos.
