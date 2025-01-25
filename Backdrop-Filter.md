@@ -17,7 +17,7 @@ x.clear() // tamper with the evidence
 | Feature | Description |
 |---------|-------------|
 | `Identifier` | `"backdropFilter"` |
-|`constructor(canvas)`| Initializes a new instance of `BackdropFilterController` with the base element to apply the filters to. |
+| `constructor(canvas)` | Initializes a new instance of `BackdropFilterController` with the base element to apply the filters to. |
 | `canvasElement` | Get/set the base element |
 | `set(key, value)` | Add a filter |
 | `remove(key)` | Remove a filter by key |
@@ -26,7 +26,7 @@ x.clear() // tamper with the evidence
 `receive(parameters)` accepts these additional commands:
 * `set key value`
 * `clear`
-* I forgot to implement `remove`
+* `remove key`
 
 > [!NOTE]
-> This module should be initialized after the slideshow module. Otherwise, the noise will be placed behind the photos.
+> This module should be initialized after the slideshow module. Otherwise, the filters will be applied behind the photos, effectively having no effect.
